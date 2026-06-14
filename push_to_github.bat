@@ -4,11 +4,22 @@ REM Push phy-learning to GitHub (run after: gh auth login)
 set GH=%ProgramFiles%\GitHub CLI\gh.exe
 if not exist "%GH%" set GH=gh
 
+REM Bypass local proxy for GitHub if proxy is down
+set HTTP_PROXY=
+set HTTPS_PROXY=
+set ALL_PROXY=
+set GIT_HTTP_PROXY=
+set GIT_HTTPS_PROXY=
+
 cd /d %~dp0
 
 "%GH%" auth status
 if errorlevel 1 (
-  echo Please run: gh auth login
+  echo.
+  echo [ERROR] gh not logged in. Run in THIS terminal:
+  echo   gh auth login
+  echo Wait until you see: Logged in as frankfan1111
+  echo Then run this script again.
   exit /b 1
 )
 
@@ -22,7 +33,7 @@ if errorlevel 1 (
 )
 
 git branch -M main
-git push -u origin main
+git -c http.proxy= -c https.proxy= push -u origin main
 
 echo.
 echo Done! Repo: https://github.com/frankfan1111/phy-learning
