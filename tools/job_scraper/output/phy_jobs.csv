@@ -1,0 +1,7 @@
+﻿source,title,company,city,salary,experience,education,description,url
+liepin,物理层软件开发工程师,极芯通讯,西安,20-30k,3-5年,硕士,NR/LTE/WiFi基带软件开发; C/C++/Python; 3GPP协议; CEVA DSP汇编优化; 链路验证,
+liepin,5G/NTN无线通信物理层工程师,京信通信,广州,15-25k·14薪,3-5年,硕士,5G NR及NTN物理层; OFDM/MIMO/波束赋形; LDPC/Polar; ARM/DSP; 3GPP R17/R18,
+liepin,终端通信协议开发工程师（物理层）,鼎桥,北京,15-35k,5年以上,本科,4G/5G/NTN终端PHY; 信道编解码/估计/调制解调; C/C++; 嵌入式; Modem/WiFi共存,
+boss,5G 物理层（PHY）开发工程师,未知,北京,20-40k,3-5年,本科,5G基站和终端PHY算法实现; 代码设计开发移植优化; 系统集成测试,
+boss,5G物理层算法工程师,爱瑞无线,成都,15-30k·15薪,经验不限,本科,LTE/5G算法设计; 链路仿真; 定点性能验证; 数字信号处理; DSP编程,
+boss,通信算法工程师,星联芯通,成都,30-60k,3-5年,硕士,低轨卫星基带芯片; 物理层算法; 浮点定点; MATLAB/C,

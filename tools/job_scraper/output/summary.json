@@ -1,0 +1,61 @@
+{
+  "keywords": [
+    "物理层",
+    "基带",
+    "5G PHY",
+    "Modem"
+  ],
+  "job_count": 6,
+  "top_skills": [
+    {
+      "skill": "物理层",
+      "count": 6,
+      "percentage": 100.0
+    },
+    {
+      "skill": "5G",
+      "count": 4,
+      "percentage": 66.7
+    },
+    {
+      "skill": "DSP",
+      "count": 3,
+      "percentage": 50.0
+    },
+    {
+      "skill": "C/C++",
+      "count": 2,
+      "percentage": 33.3
+    },
+    {
+      "skill": "C++",
+      "count": 2,
+      "percentage": 33.3
+    },
+    {
+      "skill": "3GPP",
+      "count": 2,
+      "percentage": 33.3
+    },
+    {
+      "skill": "LTE",
+      "count": 2,
+      "percentage": 33.3
+    },
+    {
+      "skill": "NR",
+      "count": 2,
+      "percentage": 33.3
+    },
+    {
+      "skill": "WiFi",
+      "count": 2,
+      "percentage": 33.3
+    },
+    {
+      "skill": "基带",
+      "count": 2,
+      "percentage": 33.3
+    }
+  ]
+}
